@@ -80,4 +80,3 @@ Setiap halaman — mulai dari Website Publik, SIAKAD, hingga CBT — dilengkapi 
 | Sky Breeze (`#0ea5e9`) | Aqua Mint (`#06b6d4`) | Soft Ocean (`#2563eb`) |
 | :---: | :---: | :---: |
 | ![SIAKAD Sky Breeze](./docs/siakad/images/02-dashboard-sky.png) | ![SIAKAD Aqua Mint](./docs/siakad/images/03-dashboard-aqua.png) | ![SIAKAD Soft Ocean](./docs/siakad/images/04-dashboard-ocean.png) |
-# pesantren-digital
