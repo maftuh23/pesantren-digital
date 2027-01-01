@@ -1,0 +1,8 @@
+[submodule "siakad"]
+	path = siakad
+	url = https://github.com/PT-Kiriminn-Platform-Nusantara/pesantren-digital-siakad.git
+	branch = main
+[submodule "cbt"]
+	path = cbt
+	url = https://github.com/PT-Kiriminn-Platform-Nusantara/pesantren-digital-cbt.git
+	branch = main
